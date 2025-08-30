@@ -1,0 +1,15 @@
+ body {
+    font-family: Arial, sans-serif; 
+    margin:0; 
+    background:#f9f9f9;
+}
+    header {background:brown; color:white; text-align:center; padding:15px;}
+    nav {background:#333; text-align:center; padding:10px; height: 20px;}
+    nav a {color:white; text-decoration:none; margin:0 15px;}
+    nav a:hover {color:#b07824; border: 1px solid ; border-radius: 5px;}
+    section {padding:20px; max-width:900px; margin:auto; background:white; margin-top:20px; border-radius:8px;}
+    h2 {color:brown;}
+    .portfolio {display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:15px;}
+    .portfolio img {width:100%; border-radius:8px;}
+    footer {background:#333; color:white; text-align:center; padding:10px; margin-top:20px;}
+    
